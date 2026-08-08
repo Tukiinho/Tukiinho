@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- BANNER PRINCIPAL COM ESTILO CYBERPUNK / HUD -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1a0000&custom_title=SYSTEM_INITIALIZED&text=TUKI_WORLD'S&fontSize=38&fontColor=ff2a2a&stroke=800000&strokeWidth=1&height=220&section=header" alt="Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1a0000&custom_title=SYSTEM_INITIALIZED&text=TUKI'S_WORLD&fontSize=38&fontColor=ff2a2a&stroke=800000&strokeWidth=1&height=220&section=header" alt="Header Banner" width="100%" />
 
   <!-- TYPING ANIMATION -->
   <a href="https://git.io/typing-svg">
